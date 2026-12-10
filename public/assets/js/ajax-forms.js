@@ -1,6 +1,10 @@
 // Asistencia IA: agent-host-session://copilotcli/e81861a7-e5fc-4c0d-b3ab-468aa0c93678
 document.querySelectorAll('form[method="post"]:not([data-no-ajax])').forEach((form) => {
     form.addEventListener('submit', async (event) => {
+        // Evita duplicar el envío AJAX si otro manejador ya canceló el submit, por ejemplo, al confirmar una acción.
+        if (event.defaultPrevented) {
+            return;
+        }
         event.preventDefault();
 
         const submitter = event.submitter;

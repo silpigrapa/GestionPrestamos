@@ -2,6 +2,13 @@
 
 Aplicación web en PHP y MariaDB para administrar herramientas, clientes, solicitudes de alquiler, entregas, devoluciones y reportes.
 
+## Datos académicos
+
+- **Autora:** Silvia Graciela Acosta.
+- **Carrera:** Tecnicatura Superior en Análisis y Desarrollo de Software.
+- **Institución:** Instituto Superior Gaspar L. Benavento.
+- **Asignatura:** Programación 3.
+
 ## Requisitos
 
 - PHP 8.1 o superior.
