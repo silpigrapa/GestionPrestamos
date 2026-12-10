@@ -1,0 +1,40 @@
+@startuml gestionprestamos
+left to right direction
+
+actor Administrador
+actor Encargado
+actor Usuario
+
+rectangle "La Obra - Gestión de alquiler de herramientas" {
+  usecase "Gestionar usuarios" as U1
+  usecase "Gestionar objetos" as U2
+  usecase "Registrar préstamo" as U3
+  usecase "Registrar devolución" as U4
+  usecase "Consultar disponibilidad" as U5
+  usecase "Consultar historial" as U6
+  usecase "Generar reportes" as U7
+  usecase "Consultar auditoría" as U8
+  usecase "Solicitar alquiler" as U9
+  usecase "Aprobar solicitud y confirmar entrega" as U10
+  usecase "Rechazar solicitud" as U11
+}
+
+Administrador -- U1
+Administrador -- U2
+Administrador -- U7
+Administrador -- U8
+
+Encargado -- U2
+Encargado -- U3
+Encargado -- U4
+Encargado -- U5
+Encargado -- U6
+Encargado -- U7
+Encargado -- U10
+Encargado -- U11
+
+Usuario -- U5
+Usuario -- U6
+Usuario -- U9
+
+@enduml

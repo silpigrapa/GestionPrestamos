@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#dce8e7"/>
+      <stop offset="1" stop-color="#f2e7d2"/>
+    </linearGradient>
+    <linearGradient id="ground" x2="0" y2="1">
+      <stop stop-color="#c5a873"/>
+      <stop offset="1" stop-color="#a88958"/>
+    </linearGradient>
+  </defs>
+  <rect width="1920" height="1080" fill="url(#sky)"/>
+  <circle cx="1510" cy="170" r="82" fill="#f3c878" opacity=".8"/>
+  <path d="M0 690 220 580l150 80 220-150 205 145 185-95 210 140 245-180 210 115 275-120v290H0Z" fill="#849a89" opacity=".32"/>
+  <path d="M0 770 250 670l170 75 225-125 200 140 235-115 180 130 225-150 215 110 220-90v250H0Z" fill="#6b8172" opacity=".3"/>
+  <path d="M0 810h1920v270H0Z" fill="url(#ground)"/>
+
+  <!-- Estructura en construcción -->
+  <g fill="#c6b99c" stroke="#766b58" stroke-width="8" opacity=".88">
+    <path d="M990 390h470v420H990z"/>
+    <path d="M990 500h470M990 610h470M990 720h470"/>
+    <path d="M1105 390v420m115-420v420m115-420v420"/>
+    <path d="m990 500 115 110-115 110 115 90m0-310-115 110 115 110-115 90"/>
+    <path d="m1105 500 115 110-115 110 115 90m0-310-115 110 115 110-115 90"/>
+    <path d="m1220 500 115 110-115 110 115 90m0-310-115 110 115 110-115 90"/>
+    <path d="m1335 500 125 110-125 110 125 90m0-310-125 110 125 110-125 90"/>
+  </g>
+  <g stroke="#4d5d53" stroke-width="13" fill="none" opacity=".86">
+    <path d="M955 805V350h540v455"/>
+    <path d="M930 410h590M930 535h590M930 660h590"/>
+    <path d="m955 410 135 125-135 125m0-250 135 125-135 125"/>
+    <path d="m1090 410 135 125-135 125m0-250 135 125-135 125"/>
+    <path d="m1225 410 135 125-135 125m0-250 135 125-135 125"/>
+    <path d="m1360 410 135 125-135 125m0-250 135 125-135 125"/>
+  </g>
+
+  <!-- Grúa torre -->
+  <g fill="#d39a43" stroke="#725b37" stroke-width="8" opacity=".92">
+    <path d="M480 805h36l48-590h-34z"/>
+    <path d="m460 805 35-12 30 12 30-12 34 12v18H460z"/>
+    <path d="M310 230h640v27H310z"/>
+    <path d="m310 230 75-63 65 63 65-63 65 63 65-63 65 63 65-63 65 63"/>
+    <path d="M815 257v54h18v-54z"/>
+    <path d="M825 311v128m-24 0h48m-38 0v-18h28v18"/>
+    <path d="M340 257v55h18v-55z"/>
+    <path d="M350 312v166m-20 0h40m-32 0v-18h24v18"/>
+  </g>
+  <g stroke="#725b37" stroke-width="6" fill="none" opacity=".8">
+    <path d="M350 230v-48h480v48"/>
+    <path d="m390 230 110-48m0 48 110-48m0 48 110-48m0 48 110-48"/>
+  </g>
+  <rect x="295" y="220" width="675" height="18" rx="8" fill="#725b37" opacity=".85"/>
+
+  <!-- Montículo, conos y materiales -->
+  <g opacity=".82">
+    <path d="M0 845q145-115 300 0t310 0q130-105 265 0v235H0Z" fill="#b18c52"/>
+    <g fill="#e0a544">
+      <path d="m1490 865 38-105 38 105z"/><path d="m1600 865 38-105 38 105z"/>
+      <path d="m1710 865 38-105 38 105z"/>
+    </g>
+    <g fill="#f5eee0">
+      <path d="m1510 812 36 14v16l-48-18z"/><path d="m1620 812 36 14v16l-48-18z"/>
+      <path d="m1730 812 36 14v16l-48-18z"/>
+    </g>
+    <path d="M1190 900h250v36h-250zM1230 850h210v34h-210z" fill="#886f49"/>
+    <path d="m1180 900 24-34m30 70 24-36m30 0 24-36m30 72 24-36m30 0 24-36m30 72 24-36" stroke="#ddc99f" stroke-width="9"/>
+  </g>
+</svg>
